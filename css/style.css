@@ -593,7 +593,7 @@ a:focus,
 
    .vscode-container {
       display: flex;
-      overflow: hidden;
+      overflow-y: auto;
    }
 
    .menu-desktop a:hover {

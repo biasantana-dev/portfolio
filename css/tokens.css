@@ -1,0 +1,50 @@
+:root {
+   /* superficies e fundos */
+   --bg-void: #080b10;
+   --bg-superficie: #0f141d;
+   --bg-elevado: #161d2b;
+   --bg-glass: rgba(15, 20, 29, 0.78);
+   --bg-terminal: #06090e;
+
+   /* bordas e linhas de grade */
+   --border-sutil: rgba(255, 255, 255, 0.08);
+   --border-strong: rgba(255, 255, 255, 0.16);
+   --border-ciano: rgba(0, 240, 255, 0.35);
+   --border-roxo: rgba(168, 85, 247, 0.38);
+
+   /* tipografia e hierarquia de texto */
+   --text-primario: #f1f5f9;
+   --text-secondario: #94a3b8;
+   --text-muted: #64748b;
+
+   /* acentos principais */
+   --acento-ciano: #00f0ff;
+   --acento-ciano-escuro: rgba(0, 240, 255, 0.12);
+   --acento-roxo: #a855f7;
+   --acento-roxo-escuro: rgba(168, 85, 247, 0.14);
+
+   /* status semanticos */
+   --status-online: #10b981;
+   --status-online-escuro: rgba(16, 185, 129, 0.14);
+   --status-aviso: #f59e0b;
+   --status-aviso-escuro: rgba(245, 158, 11, 0.14);
+   --status-alerta: #f43f5e;
+   --status-alerta-escuro: rgba(244, 63, 94, 0.14);
+
+   /* tipografias */
+   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+   --font-mono: "Fira Code", monospace;
+
+   /* espaçamento */
+   --container-max: 1140px;
+   --radius-sm: 6px;
+   --radius-md: 10px;
+   --radius-lg: 14px;
+   --radius-pill: 999px;
+
+   /*  elevação e trasições */
+   --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.35);
+   --shadow-glow-ciano: 0 0 24px rgba(0, 240, 255, 0.14);
+   --transition-rapido: 0.18s ease;
+   --transition-suave: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

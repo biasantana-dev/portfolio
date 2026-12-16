@@ -1,50 +1,48 @@
 :root {
-   /* superficies e fundos */
-   --bg-void: #080b10;
-   --bg-superficie: #0f141d;
-   --bg-elevado: #161d2b;
-   --bg-glass: rgba(15, 20, 29, 0.78);
-   --bg-terminal: #06090e;
+   /* superficies foscas */
+   --fundo-principal: #090c10;
+   --fundo-painel: #0d1117;
+   --fundo-elevado: #151b23;
+   --fundo-interno: #06080b;
+   --fundo-hud: rgba(9, 12, 16, 0.9);
 
-   /* bordas e linhas de grade */
-   --border-sutil: rgba(255, 255, 255, 0.08);
-   --border-strong: rgba(255, 255, 255, 0.16);
-   --border-ciano: rgba(0, 240, 255, 0.35);
-   --border-roxo: rgba(168, 85, 247, 0.38);
+   /* bordas */
+   --borda-sutil: rgba(255, 255, 255, 0.08);
+   --borda-padrao: rgba(255, 255, 255, 0.14);
+   --borda-ciano: rgba(0, 240, 255, 0.38);
+   --borda-roxa: rgba(168, 85, 247, 0.42);
 
-   /* tipografia e hierarquia de texto */
-   --text-primario: #f1f5f9;
-   --text-secondario: #94a3b8;
-   --text-muted: #64748b;
+   /* hierarquia de texto */
+   --texto-principal: #e6edf3;
+   --texto-secundario: #8b949e;
+   --texto-suave: #6e7681;
 
-   /* acentos principais */
-   --acento-ciano: #00f0ff;
-   --acento-ciano-escuro: rgba(0, 240, 255, 0.12);
-   --acento-roxo: #a855f7;
-   --acento-roxo-escuro: rgba(168, 85, 247, 0.14);
+   /* acentos (telemetria e sintaxe) */
+   --destaque-ciano: #00f0ff;
+   --destaque-ciano-suave: rgba(0, 240, 255, 0.08);
+   --destaque-roxo: #a855f7;
+   --destaque-roxo-suave: rgba(168, 85, 247, 0.1);
 
-   /* status semanticos */
-   --status-online: #10b981;
-   --status-online-escuro: rgba(16, 185, 129, 0.14);
-   --status-aviso: #f59e0b;
-   --status-aviso-escuro: rgba(245, 158, 11, 0.14);
-   --status-alerta: #f43f5e;
-   --status-alerta-escuro: rgba(244, 63, 94, 0.14);
+   /* estados semânticos */
+   --status-ativo: #10b981;
+   --status-ativo-suave: rgba(16, 185, 129, 0.1);
+   --status-alerta: #f59e0b;
+   --status-alerta-suave: rgba(245, 158, 11, 0.1);
+   --status-erro: #f43f5e;
+   --status-erro-suave: rgba(244, 63, 94, 0.1);
 
-   /* tipografias */
-   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-   --font-mono: "Fira Code", monospace;
+   /* tipografia */
+   --fonte-principal: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+   --fonte-codigo: "Fira Code", monospace;
 
-   /* espaçamento */
-   --container-max: 1140px;
-   --radius-sm: 6px;
-   --radius-md: 10px;
-   --radius-lg: 14px;
-   --radius-pill: 999px;
+   /* dimensões e raios */
+   --largura-maxima: 1080px;
+   --altura-hud: 64px;
+   --raio-pp: 4px;
+   --raio-p: 6px;
+   --raio-m: 8px;
 
-   /*  elevação e trasições */
-   --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.35);
-   --shadow-glow-ciano: 0 0 24px rgba(0, 240, 255, 0.14);
-   --transition-rapido: 0.18s ease;
-   --transition-suave: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+   /* transições */
+   --transicao-rapida: 0.16s ease;
+   --transicao-suave: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }

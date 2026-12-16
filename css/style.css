@@ -1100,6 +1100,24 @@ body {
    color: var(--texto-principal);
 }
 
+.link-hud.ativo {
+   color: var(--texto-principal);
+}
+
+.link-hud.ativo .indice-nav {
+   color: var(--destaque-ciano);
+}
+
+@media (min-width: 600px) {
+   .palette-overlay {
+      padding-top: 108px;
+   }
+
+   .palette-atalhos {
+      display: inline-flex;
+   }
+}
+
 @media (min-width: 600px) and (max-width: 959px) {
    .faixa-stack {
       grid-template-columns: repeat(2, 1fr);
@@ -1146,10 +1164,6 @@ body {
    .acoes-hud {
       justify-self: end;
       gap: 8px;
-   }
-
-   .btn-comandos {
-      display: inline-flex;
    }
 
    .btn-menu-mobile,

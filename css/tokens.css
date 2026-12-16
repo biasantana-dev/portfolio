@@ -36,8 +36,8 @@
    --fonte-codigo: "Fira Code", monospace;
 
    /* dimensões e raios */
-   --largura-maxima: 1080px;
-   --altura-hud: 64px;
+   --largura-maxima: 1200px;
+   --altura-hud: 48px;
    --raio-pp: 4px;
    --raio-p: 6px;
    --raio-m: 8px;

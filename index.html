@@ -107,7 +107,175 @@
    </div>
 
    <main id="topo">
-      
+      <section class="secao-hero" aria-labelledby="hero-titulo">
+         <div class="container grade-hero">
+            <!-- coluna esquerda: apresentação -->
+            <div class="hero-conteudo">
+               <p class="hero-coordenada">// DESENVOLVIMENTO FULL-STACK • SÃO PAULO, BR</p>
+
+               <h1 id="hero-titulo" class="hero-titulo">
+                  Beatriz Santana — <span class="hero-titulo-sub">aplicações web completas e arquitetura de APIs.</span>
+               </h1>
+
+               <p class="hero-descricao">
+                  Graduanda em Análise e Desenvolvimento de Sistemas (UNINTER), construindo soluções ponta a ponta — da modelagem relacional de dados à integração de APIs REST.
+               </p>
+
+               <div class="hero-acoes">
+                  <a href="#projetos" class="btn-hero-primario">
+                     <span>Explorar Projetos</span>
+                     <i class="fa-solid fa-arrow-down"></i>
+                  </a>
+
+                  <a href="https://github.com/biasantana-dev" target="_blank" rel="noopener noreferrer" class="btn-hero-secundario">
+                     <i class="fa-brands fa-github"></i>
+                     <span>Ver GitHub</span>
+                  </a>
+               </div>
+            </div>
+
+            <!-- coluna direita: telemetria -->
+            <aside class="hero-telemetria" aria-label="Resumo operacional">
+               <div class="telemetria-cabecalho">
+                  <span class="telemetria-titulo">// TELEMETRIA.SYS</span>
+                  <span class="telemetria-sinal">
+                     <span class="ponto-telemetria"></span>
+                     <span>ATIVO</span>
+                  </span>
+               </div>
+
+               <dl class="lista-telemetria">
+                  <div class="linha-telemetria">
+                     <dt class="chave-telemetria">FOCO</dt>
+                     <dd class="valor-telemetria">Full-Stack Web &amp; APIs REST</dd>
+                  </div>
+
+                  <div class="linha-telemetria">
+                     <dt class="chave-telemetria">STACK CORE</dt>
+                     <dd class="valor-telemetria valor-mono">JS · Node.js · Express · MySQL</dd>
+                  </div>
+
+                  <div class="linha-telemetria">
+                     <dt class="chave-telemetria">FORMAÇÃO</dt>
+                     <dd class="valor-telemetria">ADS — UNINTER (1º Período)</dd>
+                  </div>
+
+                  <div class="linha-telemetria">
+                     <dt class="chave-telemetria">OBJETIVO</dt>
+                     <dd class="valor-telemetria">Estágio Dev • SP / Remoto</dd>
+                  </div>
+               </dl>
+            </aside>
+         </div>
+      </section>
+
+      <!-- seção de projetos -->
+      <section id="projetos" class="secao-projetos" aria-labelledby="projetos-titulo">
+         <div class="container">
+            <header class="cabecalho-secao">
+               <p class="coordenada-secao">// 01. PROJETOS EM PRODUÇÃO</p>
+               <h2 id="projetos-titulo" class="titulo-secao">Sistemas construídos ponta a ponta</h2>
+               <p class="subtitulo-secao">
+                  Principais aplicações desenvolvidas com foco em regras de negócio, integração de dados e arquitetura limpa.
+               </p>
+            </header>
+
+            <div class="indice-projetos">
+               <!-- projeto 1 - destaque -->
+               <article class="linha-projeto linha-destaque">
+                  <div class="projeto-meta-indice">
+                     <span class="projeto-indice">01 // FULL-STACK</span>
+                     <span class="projeto-status-destaque">
+                        <span class="ponto-destaque"></span>
+                        <span>DESTAQUE</span>
+                     </span>
+                  </div>
+
+                  <div class="projeto-resumo">
+                     <h3 class="projeto-titulo">Sistema de Reconciliação Financeira</h3>
+                     <p class="projeto-descricao">
+                        Aplicação full-stack para processar lotes de extratos bancários e vendas, cruzando transações automaticamente para isolar divergências de valores, taxas ou lançamentos ausentes.
+                     </p>
+                  </div>
+
+                  <div class="projeto-entrega">
+                     <p class="projeto-stack">JS ES6+ · Node.js · Express · MySQL</p>
+
+                     <footer class="projeto-acoes">
+                        <a href="https://biasantana-dev.github.io/sistema-reconciliacao-financeira/" target="_blank" rel="noopener noreferrer" class="btn-projeto-primario">
+                           <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                           <span>Demo ao Vivo</span>
+                        </a>
+                        <a href="https://github.com/biasantana-dev/sistema-reconciliacao-financeira" target="_blank" rel="noopener noreferrer" class="btn-projeto-secundario">
+                           <i class="fa-brands fa-github"></i>
+                           <span>Repositório</span>
+                        </a>
+                     </footer>
+                  </div>
+               </article>
+
+               <!-- projeto 2 -->
+               <article class="linha-projeto">
+                  <div class="projeto-meta-indice">
+                     <span class="projeto-indice">02 // FRONT-END</span>
+                     <span class="projeto-escopo">REGRAS DE NEGÓCIO</span>
+                  </div>
+
+                  <div class="projeto-resumo">
+                     <h3 class="projeto-titulo">DevPharma</h3>
+                     <p class="projeto-descricao">
+                        Sistema web de controle de inventário e vendas farmacêuticas com rastreamento de lotes, validação de entradas e alertas automáticos de estoque baixo e vencimento.
+                     </p>
+                  </div>
+
+                  <div class="projeto-entrega">
+                     <p class="projeto-stack">HTML5 · CSS3 · JS ES6+ · LocalStorage</p>
+
+                     <footer class="projeto-acoes">
+                        <a href="https://biasantana-dev.github.io/Projeto-DevPharma/" target="_blank" rel="noopener noreferrer" class="btn-projeto-primario">
+                           <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                           <span>Demo ao Vivo</span>
+                        </a>
+                        <a href="https://github.com/biasantana-dev/Projeto-DevPharma" target="_blank" rel="noopener noreferrer" class="btn-projeto-secundario">
+                           <i class="fa-brands fa-github"></i>
+                           <span>Repositório</span>
+                        </a>
+                     </footer>
+                  </div>
+               </article>
+
+               <!-- projeto 3 -->
+               <article class="linha-projeto">
+                  <div class="projeto-meta-indice">
+                     <span class="projeto-indice">03 // API REST</span>
+                     <span class="projeto-escopo">INTEGRAÇÃO &amp; DADOS</span>
+                  </div>
+
+                  <div class="projeto-resumo">
+                     <h3 class="projeto-titulo">Simulador de Autonomia</h3>
+                     <p class="projeto-descricao">
+                        Simulador de consumo energético conectado a uma API REST em Node.js e Express para cálculo de autonomia de bateria e persistência de cenários de uso.
+                     </p>
+                  </div>
+
+                  <div class="projeto-entrega">
+                     <p class="projeto-stack">JS ES6+ · Node.js · Express · API REST</p>
+
+                     <footer class="projeto-acoes">
+                        <a href="https://biasantana-dev.github.io/projeto-simulador-de-autonomia/" target="_blank" rel="noopener noreferrer" class="btn-projeto-primario">
+                           <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                           <span>Demo ao Vivo</span>
+                        </a>
+                        <a href="https://github.com/biasantana-dev/projeto-simulador-de-autonomia" target="_blank" rel="noopener noreferrer" class="btn-projeto-secundario">
+                           <i class="fa-brands fa-github"></i>
+                           <span>Repositório</span>
+                        </a>
+                     </footer>
+                  </div>
+               </article>
+            </div>
+         </div>
+      </section>
    </main>
 
    <script type="module" src="js/navegacao.js"></script>
